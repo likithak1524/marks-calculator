@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+</head>
+<body>
+    <h2>Grade Calculator</h2>
+    
+    <input type="number" id="marks" placeholder="Enter Your Marks">
+    <button onclick="calculate()">Check Grade</button>
+
+    
+    <h3 id="result"></h3>
+    <style>
+body
+{
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin-top: 100px;
+}
+
+h2
+{
+    color: #333;
+}
+
+input
+{
+    padding: 8px;
+    width: 200px;
+    margin: 10px;
+}
+
+button
+{
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover
+{
+    background-color: darkblue;
+}
+
+#result
+{
+    margin-top: 15px;
+    font-weight: bold;
+}
+</style>
+
+
+    <script>
+        function calculate() {
+            let marks = Number(document.getElementById("marks").value);
+            let grade;
+
+            if (marks >= 90) {
+                grade = "A";
+            } else if (marks >= 75) {
+                grade = "B";
+            } else if (marks >= 50) {
+                grade = "C";
+            } else {
+                grade = "Fail";
+            }
+
+            document.getElementById("result").innerHTML = "Grade: " + grade;
+        }
+    </script>
+
+</body>
+</html>
